@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    margin: 0;
+    color: #1a1a1a;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+    background: #2b7a78;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav a:hover { color: #2b7a78; }
+
+/* Hero */
+.hero { display: flex; gap: 20px; padding: 20px; }
+.hero-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-primary { background: #2b7a78; color: white; }
+.btn-outline { border: 2px solid #ddd; }
+
+/* Gallery */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.card {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+}
+.room {
+    height: 160px;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+/* Try-out */
+.furniture-controls { padding: 10px; }
+.toggle { 
+    padding: 8px 12px; 
+    background: white; 
+    border-radius: 8px; 
+    margin-right: 10px; 
+    cursor: pointer; 
+    border: 1px solid #ccc;
+}
+input[type=checkbox] { display:none; }
+
+.room-canvas {
+    margin-top: 20px;
+    height: 360px;
+    background: #eee;
+    position: relative;
+    border-radius: 12px;
+}
+.furniture {
+    position: absolute;
+    opacity: 0;
+    transition: 0.2s;
+}
+.furn-1 { left: 20%; bottom: 20px; width: 120px; }
+.furn-2 { left: 45%; bottom: 40px; width: 140px; }
+.furn-3 { right: 15%; bottom: 20px; width: 110px; }
+
+#f_chair:checked ~ .room-canvas .chair { opacity: 1; }
+#f_table:checked ~ .room-canvas .table { opacity: 1; }
+#f_lamp:checked ~ .room-canvas .lamp { opacity: 1; }
+
+/* Forms */
+.form-title { text-align: center; margin-top: 40px; }
+.form-wrap {
+    max-width: 400px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+.hint { color: red; }
+
+.small-text { text-align: center; margin-top: 10px; }
