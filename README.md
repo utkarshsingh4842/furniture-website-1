@@ -57,19 +57,6 @@ Feature	Technology
 UI / Layout	HTML5, CSS3
 Navigation	Anchor-based SPA style
 Virtual Room Try-out	Pure CSS visibility toggles
-Authentication	JavaScript + Web Crypto API (SHA-256)
-Storage	Browser LocalStorage
-Hosting	Works on GitHub Pages
-🔧 How to Run
-Clone the repository:
-
-git clone https://github.com/your-username/interior-design-showcase.git
-Open the project folder:
-
-cd interior-design-showcase
-Open index.html in your browser.
-
-No server required — everything works locally.
 
 🌐 Hosting on GitHub Pages
 Go to your repository settings
@@ -86,9 +73,7 @@ Save
 
 Your site will be live at:
 
-https://your-username.github.io/interior-design-showcase/
-⚠ Note on Security
-This project is for learning and frontend demonstration only.
+
 
 User data is stored in the browser
 
